@@ -1,7 +1,7 @@
 ### Grupo
 * Jean Carlos Penas
 
-# SISTEX - Sistema de solicitação de marmitex
+# SISTEX - Loja Virtual para compra de marmitex
 <p align="justify">
 SISTEX é um sistema web que reúne módulos de controle de produtos, funcionários e clientes dando ao cliente a praticidade de poder solicitar o serviço de entrega de marmitas onde estiver através de umas das interfaces WEB do sistema, apenas acessando o site e ao se cadastrar poderá clicar em um prato de sua preferência ou bebida em que deseja comprar e fazer o pedido. A ideia é que após este procedimento, usaremos um serviço para gerar um boleto bancário e o usuário poderá pagar esse boleto online, assim que o boleto for pago, tempo que dura em torno de 30 minutos, o sistema do banco nos notificará através de um de seus serviços, essa notificação será repassada para gestão do estabelecimento que por sua vez cria a ordem de serviço para iniciar a montagem do prato e em seguida fazer a entrega do mesmo.
 </p>
