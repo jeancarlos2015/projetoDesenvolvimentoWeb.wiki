@@ -9,3 +9,15 @@ https://sistexmonolitico.herokuapp.com/
 LINK DO RELATÓRIO DE BARRAMENTO DE SERVIÇOS
 
 [Relatorio sobre Barramento de serviços](https://drive.google.com/file/d/0BwxO0dgfZc8gMDZCT0daU21YZkU/view?usp=sharing)
+
+LINK Das funcionalidades da web service servicoControleUsuarios
+
+https://servicocontroleusuarios.herokuapp.com/
+
+Mini Tutorail
+
+Para fazer um cadastro de login com Spring rest se sucede da seguinte forma:
+
+https://servicocontroleusuarios.herokuapp.com/Cadastrar/{nome}/{Senha}
+
+as demais funcionalidades seguem o mesmo princípio.
