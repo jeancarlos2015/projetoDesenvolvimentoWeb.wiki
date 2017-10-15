@@ -19,5 +19,7 @@ Mini Tutorial
 Para fazer um cadastro de login com Spring rest se sucede da seguinte forma:
 
 https://servicocontroleusuarios.herokuapp.com/Cadastrar/{nome}/{Senha}
-
+https://servicocontroleusuarios.herokuapp.com/Alterar/{nome}/{Senha}
+https://servicocontroleusuarios.herokuapp.com/Excluir/{nome}/{Senha}
+https://servicocontroleusuarios.herokuapp.com/ListarFuncionarios
 as demais funcionalidades seguem o mesmo princípio.
