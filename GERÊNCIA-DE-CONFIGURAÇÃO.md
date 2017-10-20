@@ -10,6 +10,11 @@ Terminou a Sprint 1 na data de 17/10, ainda estou construindo o primeiro serviç
 Estou  no Sprint 2, achei que terminaria o primeiro projeto no Sprint 1, infelizmente não foi possível, apareceu vários erros com relação as dependências dos teste unitários utilizando BDD que impedem que o projeto seja compilado.
 
 
-		METODOLOGIA
+## METODOLOGIA
 
 A gerência de configuração deste projeto começa com uso de uma IDE integrada com um controlador de versão. Em seguida é feito a integração do controlador de versão com um sistema de teste contínuo, este por sua vez vai realizar um bateria de testes em cima de todo o projeto, caso o projeto passe é feito a avaliação da qualidade do código e em seguida é feito o deploy para nuvem.
+
+## TECNOLOGIA
+Integração e Entrega Contínua
+
+O  ambiente de desenvolvimento será a IDE Spring Boot Suit / Netbeans, utilizando Java Web como linguagem de programação. O controlador de versão será o GITHUB que por sua vez será integrado com o TRAVIS-CI (Tester Contínuo) que vai fazer toda a parte do Teste contínuo e caso passe a qualidade do código do projeto será avaliada através do SonarQube. O processo de deploy do projeto será feito com o Heroku, mas dependendo da complexidade da sua configuração, a ferramenta pode ser mudada, já que até o presente momento apesar do deploy do projeto está sendo feito nessa plataforma, o comportamento após o deploy não está saindo como o esperado por motivos de configuração.
