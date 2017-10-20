@@ -24,3 +24,11 @@ As demais funcionalidades seguem o mesmo princípio.
 https://servicocontroleusuarios.herokuapp.com/Alterar/{nome}/{Senha}
 https://servicocontroleusuarios.herokuapp.com/Excluir/{nome}/{Senha}
 https://servicocontroleusuarios.herokuapp.com/ListarUsuarios
+
+Serviço de controle de pedidos
+
+https://servicocontrolepedidos.herokuapp.com/
+
+Serviço Gerência
+
+https://servicogerente.herokuapp.com/
