@@ -10,6 +10,9 @@ LINK DO RELATÓRIO DE BARRAMENTO DE SERVIÇOS
 
 [Relatorio sobre Barramento de serviços](https://drive.google.com/file/d/0BwxO0dgfZc8gMDZCT0daU21YZkU/view?usp=sharing)
 
+
+Serviço de controle de usuários e autenticação
+
 LINK Das funcionalidades da web service servicoControleUsuarios
 
 https://servicocontroleusuarios.herokuapp.com/
