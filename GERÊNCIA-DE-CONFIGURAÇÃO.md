@@ -28,5 +28,5 @@ O  ambiente de desenvolvimento será a IDE Spring Boot Suit / Netbeans, utilizan
 
 </p>
 
-[Configura todo a documentação aqui](https://drive.google.com/file/d/0BwxO0dgfZc8gQkI4Ymp6XzJTOFU/view?usp=sharing)
+[Configura toda a documentação aqui](https://drive.google.com/file/d/0BwxO0dgfZc8gQkI4Ymp6XzJTOFU/view?usp=sharing)
 
