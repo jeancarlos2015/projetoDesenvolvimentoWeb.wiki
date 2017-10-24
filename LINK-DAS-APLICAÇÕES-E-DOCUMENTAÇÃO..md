@@ -18,9 +18,10 @@ LINK Das funcionalidades da web service servicoControleUsuarios
 
 https://servicocontroleusuarios.herokuapp.com/
 
-Mini Tutorial
+### Mini Tutorial
 
 Para fazer um cadastro de login com Spring rest se sucede da seguinte forma:
+<br>
 Cadastrar login
 <br>
 https://servicocontroleusuarios.herokuapp.com/usuario/cadastrar/{id}/{nome}/{senha}
