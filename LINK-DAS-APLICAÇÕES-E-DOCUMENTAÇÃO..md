@@ -12,7 +12,7 @@ LINK DO RELATÓRIO DE BARRAMENTO DE SERVIÇOS
 
 ## LINKS DAS APLICAÇÕES REST QUE IRÃO COMPOR O SISTEMA ORIENTADO A SERVIÇOS
 
-Serviço de controle de usuários e autenticação
+### Serviço de controle de usuários e autenticação
 
 LINK Das funcionalidades da web service servicoControleUsuarios
 
@@ -22,18 +22,34 @@ Mini Tutorial
 
 Para fazer um cadastro de login com Spring rest se sucede da seguinte forma:
 Cadastrar login
+<br>
 https://servicocontroleusuarios.herokuapp.com/usuario/cadastrar/{id}/{nome}/{senha}
+<br>
 Excluir login
+<br>
 https://servicocontroleusuarios.herokuapp.com/usuario/excluir/{id}/{nome}/{senha}
+<br>
 Alterar login
+<br>
 https://servicocontroleusuarios.herokuapp.com/usuario/alterar/{id}/{nome}/{senha}
+<br>
 Listar usuarios
+<br>
 https://servicocontroleusuarios.herokuapp.com/usuario/listarUsuarios
+<br>
 
-Serviço de controle de pedidos
+### Serviço de controle de pedidos
+<br>
 
 https://servicocontrolepedidos.herokuapp.com/
 
-Serviço Gerência
+<br>
+
+### Serviço Gerência/Comunicação com os fornecedores
+
+<br>
 
 https://servicogerente.herokuapp.com/
+
+
+<br>
