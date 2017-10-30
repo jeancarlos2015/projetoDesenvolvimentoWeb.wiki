@@ -17,6 +17,7 @@ LINK DO RELATÓRIO DE BARRAMENTO DE SERVIÇOS
 LINK Das funcionalidades da web service servicoControleUsuarios
 
 https://servicocontroleusuarios.herokuapp.com/
+
 <br>
 
 ![](https://travis-ci.org/jeancarlos2015/servicocontroleusuario.svg?branch=master)
@@ -32,7 +33,7 @@ https://servicocontroleusuarios.herokuapp.com/usuario/cadastrar/{nome}/{senha}
 <br>
 Excluir login
 <br>
-https://servicocontroleusuarios.herokuapp.com/usuario/excluir/{nome}/{senha}
+
 <br>
 Alterar login
 <br>
@@ -47,8 +48,15 @@ https://servicocontroleusuarios.herokuapp.com/usuario/listarUsuarios
 <br>
 
 https://servicocontrolepedidos.herokuapp.com/
+<br>
+
+![](https://travis-ci.org/jeancarlos2015/servicontrolepedido.svg?branch=master)
 
 <br>
+
+
+<br>
+
 
 ### Serviço Gerência/Comunicação com os fornecedores
 
