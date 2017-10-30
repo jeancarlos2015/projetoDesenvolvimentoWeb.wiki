@@ -28,15 +28,15 @@ Para fazer um cadastro de login com Spring rest se sucede da seguinte forma:
 <br>
 Cadastrar login
 <br>
-https://servicocontroleusuarios.herokuapp.com/usuario/cadastrar/{id}/{nome}/{senha}
+https://servicocontroleusuarios.herokuapp.com/usuario/cadastrar/{nome}/{senha}
 <br>
 Excluir login
 <br>
-https://servicocontroleusuarios.herokuapp.com/usuario/excluir/{id}/{nome}/{senha}
+https://servicocontroleusuarios.herokuapp.com/usuario/excluir/{nome}/{senha}
 <br>
 Alterar login
 <br>
-https://servicocontroleusuarios.herokuapp.com/usuario/alterar/{id}/{nome}/{senha}
+https://servicocontroleusuarios.herokuapp.com/usuario/alterar/{nome}/{senha}
 <br>
 Listar usuarios
 <br>
