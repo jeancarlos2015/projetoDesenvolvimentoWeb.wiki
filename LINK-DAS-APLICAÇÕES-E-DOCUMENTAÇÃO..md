@@ -16,34 +16,25 @@ LINK DO RELATÓRIO DE BARRAMENTO DE SERVIÇOS
 
 LINK Das funcionalidades da web service servicoControleUsuarios
 
-https://servicocontroleusuarios.herokuapp.com/
-
 <br>
 
 ![](https://travis-ci.org/jeancarlos2015/servicocontroleusuario.svg?branch=master)
 
 <br>
-### Mini Tutorial
-
-Para fazer um cadastro de login com Spring rest se sucede da seguinte forma:
+### Serviço de controle de usuarios e autenticação
 <br>
-Cadastrar login
-<br>
-https://servicocontroleusuarios.herokuapp.com/usuario/cadastrar/{nome}/{senha}
-<br>
-Excluir login
+Editar/ Deletar/Exibir Login
 <br>
 
+https://servicocontroleusuarios.herokuapp.com/usuario/list
+
 <br>
-Alterar login
-<br>
-https://servicocontroleusuarios.herokuapp.com/usuario/alterar/{nome}/{senha}
-<br>
-Listar usuarios
-<br>
-https://servicocontroleusuarios.herokuapp.com/usuario/listarUsuarios
+Cadastrar Login
 <br>
 
+https://servicocontroleusuarios.herokuapp.com/usuario/new
+
+<br>
 ### Serviço de controle de pedidos
 <br>
 
