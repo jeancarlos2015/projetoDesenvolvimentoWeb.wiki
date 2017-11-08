@@ -15,14 +15,23 @@ LINK DO RELATÓRIO DE BARRAMENTO DE SERVIÇOS
 ![](https://travis-ci.org/jeancarlos2015/servicocontroleusuarios.svg?branch=master)
 
 <br>
+https://github.com/jeancarlos2015/servicocontroleusuarios.git
+<br>
 
 ### Serviço de controle de pedidos
 
+<br>
+Link do github da aplicação
 <br>
 
 ![](https://travis-ci.org/jeancarlos2015/servicocontrolepedidos.svg?branch=master)
 
 <br>
+Link do github Aplicação
+
+<br>
+
+https://github.com/jeancarlos2015/servicocontrolepedidos.git
 
 ### Serviço Gerência/Comunicação com os fornecedores
 
