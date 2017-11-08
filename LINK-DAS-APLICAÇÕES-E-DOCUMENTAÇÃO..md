@@ -43,3 +43,14 @@ https://github.com/jeancarlos2015/servicocontrolepedidos.git
 
 ### Serviço Gerência/Comunicação com os fornecedores
 
+<br>
+
+![](https://travis-ci.org/jeancarlos2015/servicogerencia.svg?branch=master)
+
+<br>
+
+Link do projeto
+
+https://github.com/jeancarlos2015/servicogerencia.git
+
+<br>
