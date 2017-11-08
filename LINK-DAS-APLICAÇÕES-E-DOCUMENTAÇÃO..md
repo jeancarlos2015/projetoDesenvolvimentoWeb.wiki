@@ -23,15 +23,5 @@ LINK DO RELATÓRIO DE BARRAMENTO DE SERVIÇOS
 
 <br>
 
-
-<br>
-
-
 ### Serviço Gerência/Comunicação com os fornecedores
 
-<br>
-
-https://servicogerente.herokuapp.com/
-
-
-<br>
