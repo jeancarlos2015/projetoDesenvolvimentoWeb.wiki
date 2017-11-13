@@ -83,5 +83,9 @@ https://interfacesistex.herokuapp.com/
 
 Link do projeto da interface da aplicação
 <br>
+
 https://github.com/jeancarlos2015/interfacesistex.git
+
 <br>
+
+![](https://travis-ci.org/jeancarlos2015/interfacesistex.svg?branch=master)
