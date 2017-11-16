@@ -85,10 +85,26 @@ https://github.com/jeancarlos2015/interfacesistex.git
 
 <br>
 
-# Link da Aplicação
+# Link das Aplicações
 
 <br>
 
-https://interfacesistex.herokuapp.com/
+Interface das aplicações
+
+<br>
+
+https://interfacegerentefornecedor.herokuapp.com/
+
+<br>
+
+![](https://travis-ci.org/jeancarlos2015/interfacesistexgerente.svg?branch=master)
+
+<br>
+
+https://interfaceusuariospedidos.herokuapp.com/
+
+<br>
+
+![](https://travis-ci.org/jeancarlos2015/interfaceusuariospedidos.svg?branch=master)
 
 <br>
