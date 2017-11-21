@@ -18,7 +18,7 @@ https://github.com/jeancarlos2015/servicocontroleusuarios.git
 
 <br>
 
-Link do Serviço
+Link do Serviço de controle de usuarios
 
 <br>
 
@@ -34,7 +34,7 @@ https://servicocontroleusuarios.herokuapp.com/
 ### Serviço de controle de pedidos
 
 <br>
-Link do github Aplicação
+Link do serviço de controle de pedidos
 <br>
 
 https://servicocontrolepedidos.herokuapp.com/
