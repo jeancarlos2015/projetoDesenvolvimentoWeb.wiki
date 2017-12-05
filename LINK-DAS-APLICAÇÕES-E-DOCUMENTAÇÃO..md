@@ -8,28 +8,6 @@ LINK DO RELATÓRIO DE BARRAMENTO DE SERVIÇOS
 
 ## LINKS DAS APLICAÇÕES REST QUE IRÃO COMPOR O SISTEMA ORIENTADO A SERVIÇOS
 
-### Serviço de controle de usuários e autenticação
-
-<br>
-Link do github da aplicação
-<br>
-
-https://github.com/jeancarlos2015/servicocontroleusuarios.git
-
-<br>
-
-Link do Serviço de controle de usuarios
-
-<br>
-
-https://servicocontroleusuarios.herokuapp.com/
-
-<br>
-
-
-![](https://travis-ci.org/jeancarlos2015/servicocontroleusuarios.svg?branch=master)
-
-<br>
 
 ### Serviço de controle de pedidos
 
